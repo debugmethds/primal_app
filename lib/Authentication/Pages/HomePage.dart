@@ -206,43 +206,43 @@ class _HomePageState extends State<HomePage> with WidgetsBindingObserver {
         primaryWidget: Image.asset("assets/app_logo.png", width: 115),
         rightWidget: Row(
           children: [
-            InkWell(
-              onTap: () async {
-                print("Sync clicked");
-                syncController.isDataSyncLoading.value = true;
-                await Get.put(SyncController()).pushLocalData();
-                // await Get.put(SyncController()).pushPendingFiles();
-                // await Get.put(SyncController()).syncAll();
-                updateDashBoard();
-                syncController.isDataSyncLoading.value = false;
-                // Get.dialog(
-                //   Scaffold(
-                //     body: Container(
-                //       height: Get.height,
-                //       width: Get.width,
-                //       color: Colors.black.withOpacity(0.3),
-                //       child: Center(
-                //         child: Container(
-                //           width: Get.width,
-                //           height: 200,
-                //           child: Column(
-                //             children: [
-                //               Text("Pending Items for sync")
-                //             ],
-                //           ),
-                //         ),
-                //       ),
-                //     ),
-                //   )
-                // );
-              },
-              child: Icon(
-                CupertinoIcons.arrow_2_circlepath,
-                size: 24,
-                color: Colors.grey.shade900.withOpacity(0.7),
-              ),
-            ),
-            hSpacer(12),
+            // InkWell(
+            //   onTap: () async {
+            //     print("Sync clicked");
+            //     syncController.isDataSyncLoading.value = true;
+            //     await Get.put(SyncController()).pushLocalData();
+            //     // await Get.put(SyncController()).pushPendingFiles();
+            //     // await Get.put(SyncController()).syncAll();
+            //     updateDashBoard();
+            //     syncController.isDataSyncLoading.value = false;
+            //     // Get.dialog(
+            //     //   Scaffold(
+            //     //     body: Container(
+            //     //       height: Get.height,
+            //     //       width: Get.width,
+            //     //       color: Colors.black.withOpacity(0.3),
+            //     //       child: Center(
+            //     //         child: Container(
+            //     //           width: Get.width,
+            //     //           height: 200,
+            //     //           child: Column(
+            //     //             children: [
+            //     //               Text("Pending Items for sync")
+            //     //             ],
+            //     //           ),
+            //     //         ),
+            //     //       ),
+            //     //     ),
+            //     //   )
+            //     // );
+            //   },
+            //   child: Icon(
+            //     CupertinoIcons.arrow_2_circlepath,
+            //     size: 24,
+            //     color: Colors.grey.shade900.withOpacity(0.7),
+            //   ),
+            // ),
+            // hSpacer(12),
             InkWell(
               onTap: () {
                 // Get.put(AuthController()).callLogout();
@@ -312,10 +312,10 @@ class _HomePageState extends State<HomePage> with WidgetsBindingObserver {
           //   )
           // );
         },
-        child: SingleChildScrollView(
+        child: ListView(
           // child: Stack(
-          //   children: [
-          child: Obx(() {
+          children: [
+          Obx(() {
             return Shimmer(
               child: ShimmerLoading(
                 isLoading: syncController.isDataSyncLoading.value,
@@ -800,7 +800,7 @@ class _HomePageState extends State<HomePage> with WidgetsBindingObserver {
           //   }
           // )
 
-          //   ],
+            ],
           // ),
         ),
       
