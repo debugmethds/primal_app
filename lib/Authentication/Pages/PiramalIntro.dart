@@ -12,27 +12,42 @@ class PiramalIntro extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Container(
-      padding: const EdgeInsets.symmetric(horizontal: 16,vertical: 16),
+      padding: const EdgeInsets.fromLTRB(24,10,48,16),
       decoration: BoxDecoration(
+      //   color: Colors.white,
+      //   borderRadius: BorderRadius.circular(16),
+      //   border: Border.all(
+      //       color: const Color(0XFF6B7280).withOpacity(0.3),
+      //       width: 1
+      //   ),
+      //   boxShadow: [
+      //     BoxShadow(
+      //       color: Colors.grey.withOpacity(0.2),
+      //       spreadRadius: 2,
+      //       blurRadius: 6,
+      //       offset: const Offset(0, 3),
+      //     ),
         color: Colors.white,
         borderRadius: BorderRadius.circular(16),
         border: Border.all(
-            color: const Color(0XFF6B7280).withOpacity(0.3),
-            width: 1
+            color: Colors.grey.shade200,//const Color(0XFF6B7280).withOpacity(0.3),
+            width: 2
         ),
         boxShadow: [
           BoxShadow(
-            color: Colors.grey.withOpacity(0.2),
+            color: Colors.grey.shade200,//.withOpacity(0.2),
             spreadRadius: 2,
-            blurRadius: 6,
+            blurRadius: 3,
             offset: const Offset(0, 3),
           ),
         ],
       ),
+      
       child: Row(
+        mainAxisSize: MainAxisSize.min,
         children: [
           Container(
-            padding: const EdgeInsets.symmetric(horizontal: 10,vertical: 10),
+            padding: const EdgeInsets.all( 6),
             decoration: const BoxDecoration(
               borderRadius: BorderRadius.all(Radius.circular(16)),
               gradient: LinearGradient(
@@ -46,12 +61,12 @@ class PiramalIntro extends StatelessWidget {
             ),
             child:  Image.asset(
               'assets/ic_building.png',
-              height: 32,
-              width: 32,
+              height: 28,
+              width: 28,
             ),
           ),
 
-          hSpacer(16),
+          // hSpacer(8),
           Column(
             crossAxisAlignment: CrossAxisAlignment.center,
             mainAxisAlignment: MainAxisAlignment.center,

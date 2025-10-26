@@ -48,6 +48,7 @@ class _PrimaryButtonV2State extends State<PrimaryButtonV2> {
       ),
       child: ElevatedButton(
         style: ElevatedButton.styleFrom(
+          elevation: 4,
           backgroundColor: ThemeConstant.COLOR_ENABLED,
           foregroundColor: Colors.white,
           padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 16),

@@ -15,7 +15,7 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    AppTheme appTheme = AppTheme();
+    // AppTheme appTheme = AppTheme();
     return GetMaterialApp(
       navigatorKey: Get.key,
       popGesture: Get.isPopGestureEnable,

@@ -6,24 +6,24 @@
   "configurations": [
     {
       "name": "development",
-      "program": "lib/main/main_dev.dart",
+      "program": "lib/main.dart",
       "request": "launch",
       "type": "dart",
-      "args": [
-        "--no-sound-null-safety"
-    ]
+    //   "args": [
+    //     "--no-sound-null-safety"
+    // ]
     },
     {
       "name": "production",
       "program": "lib/main/main_prod.dart",
       "request": "launch",
       "type": "dart",
-      "args": [
-        "--no-sound-null-safety"
-    ]
+    //   "args": [
+    //     "--no-sound-null-safety"
+    // ]
     },
     {
-      "name": "ortharize (profile mode)",
+      "name": "Project (profile mode)",
       "request": "launch",
       "type": "dart",
       "flutterMode": "profile"

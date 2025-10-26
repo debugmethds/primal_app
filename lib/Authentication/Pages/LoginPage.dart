@@ -71,7 +71,7 @@ class _LoginPageState extends State<LoginPage> {
                     color: Colors.black,
                     fontSize: 30,
                     fontWeight: FontWeight.w700,
-
+                    
                   ),
                 ),
                 vSpacer(16),
